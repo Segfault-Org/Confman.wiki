@@ -8,6 +8,7 @@ Contains necessary information for Confman to run your item.
 [Item]
 Action = install / delete / mkdir / patch / exec / (your custom runner)
 # Item = .
+# ActionVerb = xxx
 # ExecVerify = ./verify.sh
 # ExecCheck = ./relate/path/to/your/custom/environment\ checking\ script.sh
 # ExecBefore = ./will_be_ran_before_executing.sh %file 
@@ -17,6 +18,7 @@ Action = install / delete / mkdir / patch / exec / (your custom runner)
 |------------|----------|---------------|----------------------------------------------------------------------------------------|
 | Action     | Yes      | String        | The runner of the action. See builtin runners, or specify path to the external runner. |
 | Item       | No       | String (Path) | Specify a custom path to the item. Must be an existing file or folder.                 |
+| ActionVerb | No       | String | See External Runners.                |
 | ExecVerify | No       | String (Path) | Verification script. (See below note on scripts)                                       |
 | ExecCheck  | No       | String (Path) | Additional environment check script. (See below note on scripts)                       |
 | ExecBefore | No       | String (Path) | Pre-exec hook. (See below note on scripts)                                             |
