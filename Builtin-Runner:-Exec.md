@@ -6,7 +6,7 @@ Execute a custom script during run stage.
 
 The item must be executable by the user running Confman.
 
-# Options
+# Options `[Exec]`
 
 | Option               | Required | Type          | Description                                                                                                                                    |
 |----------------------|----------|---------------|------------------------------------------------------------------------------------------------------------------------------------------------|
