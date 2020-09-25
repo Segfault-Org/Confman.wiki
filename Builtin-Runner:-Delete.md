@@ -6,7 +6,7 @@ Deletes the exact path to the item. The item could be any file or folder.
 
 The user running Confman must have appropriate permission of deleting that file or folder.
 
-# Options
+# Options `[Delete]`
 
 | Option               | Required | Type          | Description                                                                                                                                    |
 |----------------------|----------|---------------|------------------------------------------------------------------------------------------------------------------------------------------------|
