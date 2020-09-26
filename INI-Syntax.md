@@ -30,6 +30,8 @@ All scripts should be executable. This will not be checked during the check stag
 
 All `%file` in paths will be replaced with the item's absolute path.
 
+All paths will be wrapped in `sh` to get better escaping and argument processing, except `Action` with external runner. External runners will only accept path to the runner, not arguments. 
+
 All execution take place on the direct parent folder of the INI file.
 
 For success result, return 0. Otherwise, specify an exit code, which will become the final exit code of Codman.
